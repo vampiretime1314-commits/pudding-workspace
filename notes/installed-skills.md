@@ -4,18 +4,23 @@
 - https://github.com/anthropics/skills （Apache-2.0）
 - https://github.com/gamedev-skills/awesome-gamedev-agent-skills （Apache-2.0）
 - https://github.com/bergside/awesome-design-skills （MIT）
-- https://github.com/modelcontextprotocol/servers （MIT/Apache-2.0 轉換中）
-- https://github.com/punkpeye/awesome-mcp-servers （MIT，清單型 repo）
+- https://github.com/modelcontextprotocol/servers
+- https://github.com/punkpeye/awesome-mcp-servers （MIT，清單型）
+- https://github.com/tradermonty/claude-trading-skills （MIT）
+- https://github.com/himself65/finance-skills （MIT）
+- https://github.com/voltagent/awesome-agent-skills （MIT，清單型）
 
-## 安裝到 ~/workspace/custom-skills/ 的技能（20 個，只取 SKILL.md）
+## 第一批 20 個
 文：anthropic-pdf、anthropic-docx、anthropic-pptx、anthropic-xlsx、anthropic-doc-coauthoring、anthropic-mcp-builder
 設計：anthropic-frontend-design、anthropic-canvas-design、anthropic-theme-factory、design-clean、design-bold、design-neon、design-glassmorphism
 武（遊戲）：gamedev-router、gamedev-game-feel、gamedev-level-design、gamedev-game-ui-ux、gamedev-create-game-assets、gamedev-rpg、gamedev-roguelike
 
-觸發方式：直接跟布丁說需求即可（例如「幫我做簡報」「設計一個霓虹風頁面」「做一個 RPG 小遊戲」），布丁會搜尋並讀取對應 skill。
+## 第二批 12 個（2026-12-14 晚，概念改寫版，未複製外部程式）
+金融：finance-technical-analysis、finance-company-valuation、finance-market-breadth、finance-earnings-analysis、finance-risk-exposure（不保證獲利、不自動下單）
+影片：video-short-form、video-motion-graphics
+資料：data-visualization、data-dashboard
+抓取：web-scraping-research
+資安：security-skill-audit、security-account-hardening
 
-## MCP servers 評估（未安裝）
-modelcontextprotocol/servers 內含 fetch、time、memory、sequentialthinking、filesystem、git、everything。
-- fetch/time/memory/sequentialthinking：布丁已有等效內建工具，裝了是重複。
-- filesystem/git：會給予廣泛檔案/版本庫存取，布丁已有受控的檔案與 GitHub connector，不另外開權限。
-awesome-mcp-servers 是清單不是程式，保留在本地當目錄，之後想接特定服務再逐一評估安全接入。
+觸發方式：直接跟布丁說需求即可。
+MCP servers 未安裝：已有等效內建工具，filesystem/git 權限太廣。
