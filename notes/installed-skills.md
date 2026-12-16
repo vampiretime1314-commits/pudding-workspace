@@ -24,3 +24,22 @@
 
 觸發方式：直接跟布丁說需求即可。
 MCP servers 未安裝：已有等效內建工具，filesystem/git 權限太廣。
+
+## 第三批 26 個（2026-12-14 晚，Lin 領域優先、安全掃描、概念改寫）
+遊戲：gamedev-economy-balance、gamedev-save-systems、gamedev-game-ai、gamedev-audio-design、gamedev-procedural-gen、gamedev-camera-input、gamedev-performance
+音樂：music-playlist-curation、kpop-info-tracking
+台股：finance-sector-rotation、finance-market-news、finance-stock-correlation
+購物造型：shopping-price-compare、style-outfit-design、image-prompt-craft
+工作生活：work-schedule-roster、automation-workflow
+短劇文案：short-drama-storyboard、social-copywriting、copywriting-editing
+資訊追蹤：info-tracking-digest、seo-ai-search
+開發：dev-systematic-debugging、dev-code-review、skill-creator、brainstorming-planning
+
+## 第四批 5 個（2026-12-17，安全掃描、只讀說明、概念改寫、未執行外部腳本）
+- video-game-clipper（遊戲影片剪輯；來源概念 MoneyMasteryHub/free-claude-video-skills，無 LICENSE 檔、條款不可重新上傳技能，未下載 zip）
+- video-html-to-mp4（HTML轉影片；來源概念 heygen-com/hyperframes，Apache-2.0，雲端付費點數不用）
+- music-ai-scoring（AI作曲配樂；來源概念 MoneyMasteryHub Music Studio，未下載模型/程式）
+- poe2-build-planner（POE2配裝計算；來源概念 PathOfBuildingCommunity/PathOfBuilding-PoE2，未下載/未執行程式）
+- free-games-tracker（免費遊戲追蹤；來源概念 spin311/epic-free-games-claim，GPL-3.0，未安裝擴充功能、只提醒不自動領取）
+
+總數：自訂技能資料夾 66 個（含布丁自有 3 個）。
