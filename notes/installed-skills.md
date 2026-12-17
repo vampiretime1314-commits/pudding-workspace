@@ -43,3 +43,10 @@ MCP servers 未安裝：已有等效內建工具，filesystem/git 權限太廣�
 - free-games-tracker（免費遊戲追蹤；來源概念 spin311/epic-free-games-claim，GPL-3.0，未安裝擴充功能、只提醒不自動領取）
 
 總數：自訂技能資料夾 66 個（含布丁自有 3 個）。
+
+## 第五批 4 個（2026-12-17 熱榜，安全掃描、只讀 README/LICENSE、概念改寫、未執行外部腳本/未下載模型）
+- gamedev-local-asset-pipeline（本地AI遊戲素材管線；來源概念 JaySpiffy/GameAssetStudio MIT，未下載 Docker/模型/安裝包）
+- gamedev-threejs-browser（Three.js瀏覽器遊戲；來源概念 majidmanzarpour/threejs-game-skills MIT，未執行 install.sh/npx，未用 Tripo/Gemini/ElevenLabs 付費金鑰）
+- gamedev-pixel-vfx（像素特效；來源概念 patch-gg/pixelfx MIT，未複製特效程式碼）
+- info-world-monitor（世界監測簡報；來源概念 koala73/worldmonitor AGPL-3.0，未複製程式碼、未裝 CLI/MCP、未用付費 API）
+總數：自訂技能資料夾 70 個（含布丁自有 3 個）。
