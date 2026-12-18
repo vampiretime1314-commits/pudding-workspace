@@ -55,3 +55,7 @@ MCP servers 未安裝：已有等效內建工具，filesystem/git 權限太廣�
 - rapid-prototype-validation（快速原型驗證；來源概念 mattpocock/skills prototype，MIT，https://github.com/mattpocock/skills/blob/main/skills/engineering/prototype/SKILL.md）
 - teach-learning-workspace（分段教學工作區；來源概念 mattpocock/skills teach，MIT，https://github.com/mattpocock/skills/blob/main/skills/productivity/teach/SKILL.md）
 總數：自訂技能資料夾 72 個（含布丁自有 3 個）。
+
+## 第七批 1 個（2026-12-18 每日熱榜，安全掃描、只讀 README/SKILL.md/LICENSE、概念改寫、未執行外部腳本/未下載程式本體）
+- video-cinematic-cut（電影感短片剪輯導演；來源概念 Leonxlnx/cinetic cinetic-studio，MIT，https://github.com/Leonxlnx/cinetic/blob/main/skills/cinetic-studio/SKILL.md）
+總數：自訂技能資料夾 80 個。
